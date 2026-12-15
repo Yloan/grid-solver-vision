@@ -1,0 +1,16 @@
+*.out
+*.o
+*.obj
+
+.DS_Store
+compile_flags.txt
+main
+build/
+.cache
+compile_commands.json
+out/
+local/
+/solver
+tests/grid
+data_training/
+.vscode/

@@ -1,0 +1,9 @@
+#pragma once
+typedef enum Solver_Status {
+    STATUS_OK,
+    STATUS_OOM,
+    STATUS_ARG_SURFACE_MISSING,
+    STATUS_INVALID_SURFACE_FORMAT,
+    STATUS_GRID_NOT_FOUND,
+    STATUS_IMAGE_SAVE_FAILED
+} Solver_Status;
